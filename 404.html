@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eakraj Raut</title>
+<meta name="robots" content="noindex">
+<script>
+  // GitHub Pages paths are case-sensitive: send /portfolio, /PORTFOLIO, etc. to /Portfolio/.
+  var p = location.pathname;
+  if (/^\/portfolio(\/|$)/i.test(p) && p.indexOf('/Portfolio') !== 0) {
+    location.replace('/Portfolio' + p.slice('/portfolio'.length) + location.search + location.hash);
+  } else {
+    location.replace('/Portfolio/');
+  }
+</script>
+</head>
+<body>
+<p>Page not found. <a href="/Portfolio/">Go to Eakraj Raut's portfolio</a></p>
+</body>
+</html>
